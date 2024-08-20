@@ -49,6 +49,7 @@ Each iteration starts on Monday and ends on Sunday.
 
 ## Technology and Tools
 
+- Use Pycharm as an IDE.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 
