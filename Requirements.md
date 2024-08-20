@@ -1,16 +1,25 @@
+# Polling Application Requirements
+
 ## Main Features
 
-1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
-2. Authenticated users can submit a response to any poll question during the polling period.
-3. A user can revisit a poll page to view his/her response and can change it during the polling period.
-4. No responses or changes to a response are allowed after a poll's end date.
-5. Poll questions are not visible before a poll's starting date.
-6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
-7. Voting may be restricted to people with a KU login.
-8. The application will be portable with a simple installation procedure.
+1. **Multiple-Choice Polls:** Each poll question offers multiple choices, with respondents allowed to select one option. Polls can have specific start and end dates, defining the polling period. If not specified, the poll remains open indefinitely.
 
-## Tools / Frameworks
+2. **Authenticated Responses:** Only authenticated users can submit responses during the polling period.
 
-1. Written in Python
-2. Uses the Django web framework
-3. Portable. Can be installed and run on Windows, Linux, or MacOS.
+3. **Response Revisions:** Users can revisit a poll page to view or change their response during the polling period.
+
+4. **Polling Period Enforcement:** Responses and changes are locked after the poll's end date, with no further modifications allowed.
+
+5. **Poll Visibility:** Poll questions are hidden before their start date and only become visible at the beginning of the polling period.
+
+6. **Result Accessibility:** Poll results are accessible to anyone at any time after the start date, while voting is restricted to authorized users.
+
+7. **KU Login Restriction:** Voting may be limited to users with a KU login.
+
+8. **Portability:** The application is portable, with a straightforward installation procedure compatible with Windows, Linux, and macOS.
+
+## Tools & Frameworks
+
+1. **Programming Language:** Python
+2. **Web Framework:** Django
+3. **Cross-Platform Compatibility:** The application can be installed and run on Windows, Linux, or macOS with ease.
