@@ -1,5 +1,3 @@
-# Polling Application Requirements
-
 ## Main Features
 
 1. **Multiple-Choice Polls:** Each poll question offers multiple choices, with respondents allowed to select one option. Polls can have specific start and end dates, defining the polling period. If not specified, the poll remains open indefinitely.
