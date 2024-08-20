@@ -14,7 +14,6 @@
 
 7. **KU Login Restriction:** Voting may be limited to users with a KU login.
 
-8. **Portability:** The application is portable, with a straightforward installation procedure compatible with Windows, Linux, and macOS.
 
 ## Tools & Frameworks
 
