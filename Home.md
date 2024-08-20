@@ -1,4 +1,4 @@
-# Project Documentation
+# Project Documents
 
 * [Project Plan](https://github.com/Ichi1234/ku-polls/wiki/Project-Plan)
 * [Requirements](https://github.com/Ichi1234/ku-polls/wiki/Requirements)
