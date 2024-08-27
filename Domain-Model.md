@@ -1,3 +1,4 @@
 ## Iteration 1 Domain Model
 
-to be add
+![Iteration 1 model diagram](../../blob/main/diagrams/iteration1_model_diagram.png)
+
