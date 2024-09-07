@@ -3,6 +3,7 @@
 * [[Project Plan]]
 * [[Requirements]]
 * [[Vision and Scope]]
+* [[Domain Model]]
 
 # Iteration Plan
 
